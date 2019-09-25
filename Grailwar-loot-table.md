@@ -20,10 +20,15 @@ The format is as following using the example:
     `}`
 
 "Loot-Pool-Name": Json array with the loot pools name. In this case "Experience". Contains the actual loots as json objects.
+
 "type": Possible type include XP/ITEM/SERVANT/ASTRALSORCERY/THAUMCRAFT/BOTANIA/BLOODMAGIC. 
+
     SERVANT allows you to keep your servant (WIP ATM).
+
     ASTRALSORCERY gives you a free perk point.
+
     THAUMCRAFT/BOTANIA/BLOODMAGIC are WIP.
+
 "chance": Chance as float for the loot to be given. If not defined its 1.
 
 For ITEM:
