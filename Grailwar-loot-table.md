@@ -2,22 +2,21 @@ Edit the file in the config folder named grail.json to change possible rewards f
 
 The format is as following using the example:
 
-{
-    "[Loot-Pool-Name]": [`
-        `{`
-            `"type": "XP",`
-            `"min": 500,`
-            `"max": 1000`
-            `"chance": 0.5`
-        `},`
-        `{`
-            `"type": "ITEM",`
-            `"min": 16,`
-            `"max": 64,`
-            `"item": "minecraft:xp_bottle"`
-        }
-    ]
-}
+    {
+        "xp": [
+            {
+                "type": "XP",
+                "min": 500,
+                "max": 1000
+            },
+            {
+                "type": "ITEM",
+                "min": 16,
+                "max": 64,
+                "item": "minecraft:xp_bottle"
+            }
+        ]
+    }
 
 "Loot-Pool-Name": Json array with the loot pools name. In this case "Experience". Contains the actual loots as json objects.
 
