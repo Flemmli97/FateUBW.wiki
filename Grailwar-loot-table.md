@@ -3,7 +3,7 @@ Edit the file in the config folder named grail.json to change possible rewards f
 The format is as following using the example:
 
     {
-        "xp": [
+        "[Loot-Pool-Name]": [
             {
                 "type": "XP",
                 "min": 500,
