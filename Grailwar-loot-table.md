@@ -23,21 +23,33 @@ The format is as following using the example:
 
 "type": Possible type include XP/ITEM/SERVANT/ASTRALSORCERY/THAUMCRAFT/BOTANIA/BLOODMAGIC. 
 
-    SERVANT allows you to keep your servant (WIP ATM).
+SERVANT allows you to keep your servant (WIP ATM).
 
-    ASTRALSORCERY gives you a free perk point.
+ASTRALSORCERY gives you a free perk point.
 
-    THAUMCRAFT/BOTANIA/BLOODMAGIC are WIP.
+THAUMCRAFT/BOTANIA/BLOODMAGIC are WIP.
 
 "chance": Chance as float for the loot to be given. If not defined its 1.
 
+***
+
 For ITEM:
+
 "min": Minimum of items given
+
 "max: Maximum of items given
+
 "item": The item given
+
 "meta": Metadata of the item. Default: 0
+
 "nbt": NBT of the item. 
 
+***
+
+
 For XP:
+
 "min": Minimum of xp given
+
 "max: Maximum of xp given
