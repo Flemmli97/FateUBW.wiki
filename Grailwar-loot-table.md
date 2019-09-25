@@ -13,7 +13,8 @@ The format is as following using the example:
                 "type": "ITEM",
                 "min": 16,
                 "max": 64,
-                "item": "minecraft:xp_bottle"
+                "item": "minecraft:xp_bottle",
+                "chance":0.7
             }
         ]
     }
