@@ -1,3 +1,5 @@
+Outdated!
+
 Edit the file in the config folder named grail.json to change possible rewards for winning a grail war.
 
 The format is as following using the example:
